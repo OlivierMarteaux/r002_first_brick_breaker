@@ -15,3 +15,12 @@
 input[type="range"]::-webkit-slider-thumb {
   @apply w-6 h-6 bg-emerald-500 rounded-full border-4 border-zinc-900 shadow-lg cursor-pointer appearance-none transition-all hover:scale-110 active:scale-95;
 }
+
+.seo-content {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
